@@ -5,7 +5,7 @@ body.is-embedded .ac-panel{inset:0;width:100%;max-width:none;border-radius:0;mar
 .ac-toolbar{display:flex;align-items:center;gap:24px;flex-shrink:0;min-height:64px;padding:10px 22px;border-bottom:1px solid #dbded3;background:#fffdf7}
 .ac-toolbar h2{margin:0;font:500 24px/1.3 Georgia,'Songti SC',serif}
 .ac-back{min-height:44px;padding:8px 12px;border:1px solid #d6ded5;border-radius:8px;color:#285d5a;background:#fffdf7;font-family:inherit;font-size:14px;font-weight:500;line-height:1.5;cursor:pointer}
-.ac-scroll{overflow:auto;overscroll-behavior:contain;min-height:0;flex:1;padding:16px 22px 24px}
+.ac-scroll{overflow:auto;overscroll-behavior:auto;min-height:0;flex:1;padding:16px 22px 24px}
 .ac-gallery{background:#fffdf7;border:1px solid #dbded3;border-radius:12px;overflow:hidden}
 .ac-gallery>summary{padding:10px 16px;min-height:44px;font-size:12px;color:#58685e;cursor:pointer;border-bottom:1px solid #dbded3}
 .ac-images,.ac-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}

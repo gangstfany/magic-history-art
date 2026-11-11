@@ -36,7 +36,8 @@ test('intrinsic course height shrinks even while the iframe viewport is still ta
  f.doc.documentElement.scrollHeight=f.doc.body.scrollHeight=2486;
  f.resize(workspace);f.flush();assert.equal(f.messages.at(-1)[0].height,2486);
  bottom=573;
- f.resize(workspace);f.flush();assert.equal(f.messages.at(-1)[0].height,650);
+ // Short content reports its real height (floor is 360), so no blank band appears below the map.
+ f.resize(workspace);f.flush();assert.equal(f.messages.at(-1)[0].height,573);
  bottom=1560;
  f.resize(workspace);f.flush();assert.equal(f.messages.at(-1)[0].height,1560);
  f.dispose();

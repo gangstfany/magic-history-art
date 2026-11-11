@@ -19,7 +19,7 @@ export function mountModuleBridge({window: win, document: doc, ResizeObserver: O
     const extent = bounds?.height > 0
       ? bounds.bottom + (win.scrollY || 0) + margin
       : Math.max(doc.documentElement.scrollHeight, doc.body?.scrollHeight || 0);
-    return Math.max(650, Math.min(10000, Math.ceil(extent)));
+    return Math.max(360, Math.min(10000, Math.ceil(extent)));
   };
   const send = type => {
     if (disposed) return;
@@ -31,8 +31,11 @@ export function mountModuleBridge({window: win, document: doc, ResizeObserver: O
   const receive = event => {
     const data = event.data;
     if (event.source !== win.parent || event.origin !== hostOrigin || !data ||
-      data.namespace !== IDENTITY.namespace || data.version !== 1 || data.module !== 'art' || data.type !== 'init') return;
-    send('ready');
+      data.namespace !== IDENTITY.namespace || data.version !== 1 || data.module !== 'art' || !['init','viewport'].includes(data.type)) return;
+    // Host's visible height: inside an iframe CSS vh means the iframe's own (host-controlled) height.
+    const vh = data.viewport?.height ?? (data.type === 'viewport' ? data.height : undefined);
+    if (Number.isFinite(vh) && vh >= 320 && vh <= 3000) doc.documentElement.style.setProperty('--host-vh', (vh / 100) + 'px');
+    if (data.type === 'init') send('ready');
   };
   const schedule = () => { win.clearTimeout(timer); timer = win.setTimeout(() => send('resize'), 100); };
   win.addEventListener('message', receive);

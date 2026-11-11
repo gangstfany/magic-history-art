@@ -102,7 +102,7 @@ body .ac-integrated .ac-fixed-question{font-size:18px;font-weight:800;line-heigh
 .ac-question-english p{font-size:12px;line-height:1.7;margin:4px 0 8px}
 body .ac-integrated .ac-tabs{position:static;flex-shrink:0;display:grid;grid-template-columns:1fr 1fr;padding:0 0 14px;margin:0 0 14px;gap:8px}
 body .ac-integrated .ac-tabs button{font-size:12.5px!important}
-body .ac-integrated .ac-content{flex:1;min-height:0;overflow:auto;padding:2px 9px 12px 0;scrollbar-gutter:stable;overscroll-behavior:contain}
+body .ac-integrated .ac-content{flex:1;min-height:0;overflow:auto;padding:2px 9px 12px 0;scrollbar-gutter:stable;overscroll-behavior:auto}
 body .ac-integrated .ac-analysis-help{font-size:11px!important;line-height:1.6!important;color:var(--ink-soft);margin:-3px 0 9px}
 .ac-detailed-difference{margin:0;border-bottom:1px solid var(--line);padding:0}
 .ac-angle-summary{min-height:54px;display:flex;align-items:center;gap:11px;cursor:pointer;list-style:none;padding:12px 2px}

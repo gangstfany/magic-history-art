@@ -33,7 +33,9 @@ html, body, button, input, select, summary, .ac-panel, .ac-panel h2, .ac-panel h
 }
 .map-panel { height:var(--art-map-height); min-height:0; background:#f0e6d6; }
 .map-svg { height:var(--art-map-height) !important; min-height:0 !important; width:100%; }
-@media (max-width:900px) { :root { --art-map-height:300px; } }
+/* Tablets/phones: map height follows the visible browser height (sent by the homepage), not a fixed 300px. */
+@media (max-width:900px) { :root { --art-map-height:clamp(300px, calc(55 * var(--host-vh, 1vh)), 560px); } }
+@media (pointer:coarse) { #panSurface { touch-action:pan-y pinch-zoom; } }
 @media (max-width:664px) {
   .art-workspace, body.is-embedded .art-workspace {
     height:auto !important; grid-template-rows:var(--art-map-height) 360px !important;
