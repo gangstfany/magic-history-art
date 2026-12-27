@@ -1,0 +1,628 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-26",
+  "projection": {
+    "name": "Equirectangular",
+    "viewBox": [
+      0,
+      0,
+      1600,
+      800
+    ],
+    "x": "(longitude+180)*1600/360",
+    "y": "(90-latitude)*800/180"
+  },
+  "scopeNote": "Archaeological sites and regions left outside the 2026-10-27 city batch. A regional-representative point only places the label in the named region; it does not assert a findspot or workshop.",
+  "sites": [
+    {
+      "siteName": "Apollo 11 Cave, Namibia",
+      "latitude": -27.75,
+      "longitude": 17.1,
+      "scope": "site",
+      "source": {
+        "matchedName": "Apollo 11 Cave",
+        "url": "https://en.wikipedia.org/wiki/Apollo_11_Cave"
+      }
+    },
+    {
+      "siteName": "Lascaux, France",
+      "latitude": 45.05361,
+      "longitude": 1.17,
+      "scope": "site",
+      "source": {
+        "matchedName": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      }
+    },
+    {
+      "siteName": "Tequixquiac, central Mexico",
+      "latitude": 19.90944,
+      "longitude": -99.14472,
+      "scope": "site",
+      "source": {
+        "matchedName": "Tequixquiac",
+        "url": "https://en.wikipedia.org/wiki/Tequixquiac"
+      }
+    },
+    {
+      "siteName": "Tassili n'Ajjer, Algeria",
+      "latitude": 25.5,
+      "longitude": 9,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Tassili n'Ajjer",
+        "url": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer"
+      }
+    },
+    {
+      "siteName": "Susa, Iran",
+      "latitude": 32.19056,
+      "longitude": 48.25778,
+      "scope": "site",
+      "source": {
+        "matchedName": "Susa",
+        "url": "https://en.wikipedia.org/wiki/Susa"
+      }
+    },
+    {
+      "siteName": "Arabian Peninsula",
+      "latitude": 23,
+      "longitude": 46,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Arabian Peninsula",
+        "url": "https://en.wikipedia.org/wiki/Arabian_Peninsula"
+      }
+    },
+    {
+      "siteName": "Liangzhu, China",
+      "latitude": 30.4,
+      "longitude": 119.99,
+      "scope": "site",
+      "source": {
+        "matchedName": "Liangzhu ancient city, Yuhang, Hangzhou",
+        "url": "https://whc.unesco.org/en/list/1592/"
+      }
+    },
+    {
+      "siteName": "Wiltshire, UK",
+      "latitude": 51.17889,
+      "longitude": -1.82611,
+      "scope": "site",
+      "source": {
+        "matchedName": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      }
+    },
+    {
+      "siteName": "Ambum Valley, Papua New Guinea",
+      "latitude": -5.4833,
+      "longitude": 143.7,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Wabag, Enga Province",
+        "url": "https://www.wikidata.org/wiki/Q2482803"
+      }
+    },
+    {
+      "siteName": "Tlatilco, central Mexico",
+      "latitude": 19.5,
+      "longitude": -99.25,
+      "scope": "site",
+      "source": {
+        "matchedName": "Tlatilco",
+        "url": "https://en.wikipedia.org/wiki/Tlatilco"
+      }
+    },
+    {
+      "siteName": "Reef Islands, Solomon Islands",
+      "latitude": -10.25,
+      "longitude": 166.16667,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Reef Islands",
+        "url": "https://en.wikipedia.org/wiki/Reef_Islands"
+      }
+    },
+    {
+      "siteName": "Uruk, Iraq",
+      "latitude": 31.32417,
+      "longitude": 45.63722,
+      "scope": "site",
+      "source": {
+        "matchedName": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      }
+    },
+    {
+      "siteName": "Hierakonpolis (Nekhen)",
+      "latitude": 25.09722,
+      "longitude": 32.77944,
+      "scope": "site",
+      "source": {
+        "matchedName": "Hierakonpolis",
+        "url": "https://en.wikipedia.org/wiki/Hierakonpolis"
+      }
+    },
+    {
+      "siteName": "Eshnunna (Tell Asmar), Iraq",
+      "latitude": 33.48417,
+      "longitude": 44.72833,
+      "scope": "site",
+      "source": {
+        "matchedName": "Eshnunna",
+        "url": "https://en.wikipedia.org/wiki/Eshnunna"
+      }
+    },
+    {
+      "siteName": "Saqqara",
+      "latitude": 29.87111,
+      "longitude": 31.21639,
+      "scope": "site",
+      "source": {
+        "matchedName": "Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Saqqara"
+      }
+    },
+    {
+      "siteName": "Ur, Iraq",
+      "latitude": 30.96165,
+      "longitude": 46.10513,
+      "scope": "site",
+      "source": {
+        "matchedName": "Ur",
+        "url": "https://en.wikipedia.org/wiki/Ur"
+      }
+    },
+    {
+      "siteName": "Karnak, Thebes (Luxor)",
+      "latitude": 25.7183,
+      "longitude": 32.6583,
+      "scope": "site",
+      "source": {
+        "matchedName": "Karnak",
+        "url": "https://en.wikipedia.org/wiki/Karnak"
+      }
+    },
+    {
+      "siteName": "Deir el-Bahri, Thebes",
+      "latitude": 25.7375,
+      "longitude": 32.6075,
+      "scope": "site",
+      "source": {
+        "matchedName": "Deir el-Bahari",
+        "url": "https://en.wikipedia.org/wiki/Deir_el-Bahari"
+      }
+    },
+    {
+      "siteName": "Amarna (Akhetaten)",
+      "latitude": 27.64528,
+      "longitude": 30.89639,
+      "scope": "site",
+      "source": {
+        "matchedName": "Amarna",
+        "url": "https://en.wikipedia.org/wiki/Amarna"
+      }
+    },
+    {
+      "siteName": "Valley of the Kings, Thebes",
+      "latitude": 25.74083,
+      "longitude": 32.60222,
+      "scope": "site",
+      "source": {
+        "matchedName": "Valley of the Kings",
+        "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+      }
+    },
+    {
+      "siteName": "Thebes",
+      "latitude": 25.72056,
+      "longitude": 32.61028,
+      "scope": "site",
+      "source": {
+        "matchedName": "Thebes, Egypt",
+        "url": "https://en.wikipedia.org/wiki/Thebes%2C_Egypt"
+      }
+    },
+    {
+      "siteName": "Dur Sharrukin (Khorsabad), Iraq",
+      "latitude": 36.50944,
+      "longitude": 43.22944,
+      "scope": "site",
+      "source": {
+        "matchedName": "Dur-Sharrukin",
+        "url": "https://en.wikipedia.org/wiki/Dur-Sharrukin"
+      }
+    },
+    {
+      "siteName": "Anavysos, Attica",
+      "latitude": 37.73333,
+      "longitude": 23.95,
+      "scope": "site",
+      "source": {
+        "matchedName": "Anavyssos",
+        "url": "https://en.wikipedia.org/wiki/Anavyssos"
+      }
+    },
+    {
+      "siteName": "Persepolis, Iran",
+      "latitude": 29.935,
+      "longitude": 52.89,
+      "scope": "site",
+      "source": {
+        "matchedName": "Persepolis",
+        "url": "https://en.wikipedia.org/wiki/Persepolis"
+      }
+    },
+    {
+      "siteName": "Veii, Italy",
+      "latitude": 42.02333,
+      "longitude": 12.38972,
+      "scope": "site",
+      "source": {
+        "matchedName": "Veii",
+        "url": "https://en.wikipedia.org/wiki/Veii"
+      }
+    },
+    {
+      "siteName": "Pompeii",
+      "latitude": 40.75,
+      "longitude": 14.48611,
+      "scope": "site",
+      "source": {
+        "matchedName": "Pompeii",
+        "url": "https://en.wikipedia.org/wiki/Pompeii"
+      }
+    },
+    {
+      "siteName": "Samothrace",
+      "latitude": 40.45,
+      "longitude": 25.5875,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Samothrace",
+        "url": "https://en.wikipedia.org/wiki/Samothrace"
+      }
+    },
+    {
+      "siteName": "Pergamon (Bergama)",
+      "latitude": 39.1325,
+      "longitude": 27.18417,
+      "scope": "site",
+      "source": {
+        "matchedName": "Pergamon",
+        "url": "https://en.wikipedia.org/wiki/Pergamon"
+      }
+    },
+    {
+      "siteName": "Mount Sinai, Egypt",
+      "latitude": 28.55556,
+      "longitude": 33.97611,
+      "scope": "site",
+      "source": {
+        "matchedName": "Saint Catherine's Monastery",
+        "url": "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+      }
+    },
+    {
+      "siteName": "Northumbria, England",
+      "latitude": 55.68,
+      "longitude": -1.8025,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Lindisfarne",
+        "url": "https://en.wikipedia.org/wiki/Lindisfarne"
+      }
+    },
+    {
+      "siteName": "Madinat al-Zahra, Spain",
+      "latitude": 37.888,
+      "longitude": -4.867,
+      "scope": "site",
+      "source": {
+        "matchedName": "Madinat al-Zahra",
+        "url": "https://en.wikipedia.org/wiki/Madinat_al-Zahra"
+      }
+    },
+    {
+      "siteName": "Conques, France",
+      "latitude": 44.6003,
+      "longitude": 2.3972,
+      "scope": "site",
+      "source": {
+        "matchedName": "Conques",
+        "url": "https://en.wikipedia.org/wiki/Conques"
+      }
+    },
+    {
+      "siteName": "Isenheim, Alsace",
+      "latitude": 47.9031,
+      "longitude": 7.2547,
+      "scope": "site",
+      "source": {
+        "matchedName": "Issenheim",
+        "url": "https://en.wikipedia.org/wiki/Issenheim"
+      }
+    },
+    {
+      "siteName": "Calamarca, present-day Bolivia",
+      "latitude": -16.90639,
+      "longitude": -68.11528,
+      "scope": "site",
+      "source": {
+        "matchedName": "Calamarca",
+        "url": "https://en.wikipedia.org/wiki/Calamarca"
+      }
+    },
+    {
+      "siteName": "Punaauia, Tahiti, French Polynesia",
+      "latitude": -17.63,
+      "longitude": -149.6,
+      "scope": "site",
+      "source": {
+        "matchedName": "Punaʻauia",
+        "url": "https://en.wikipedia.org/wiki/Puna%CA%BBauia"
+      }
+    },
+    {
+      "siteName": "Mill Run, Pennsylvania, U.S.",
+      "latitude": 39.90626,
+      "longitude": -79.46783,
+      "scope": "site",
+      "source": {
+        "matchedName": "Fallingwater",
+        "url": "https://en.wikipedia.org/wiki/Fallingwater"
+      }
+    },
+    {
+      "siteName": "Rozel Point, Great Salt Lake, Utah, U.S.",
+      "latitude": 41.4377,
+      "longitude": -112.6689,
+      "scope": "site",
+      "source": {
+        "matchedName": "Spiral Jetty",
+        "url": "https://en.wikipedia.org/wiki/Spiral_Jetty"
+      }
+    },
+    {
+      "siteName": "New Castle County, Delaware, U.S.",
+      "latitude": 39.58,
+      "longitude": -75.64,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "New Castle County, Delaware",
+        "url": "https://en.wikipedia.org/wiki/New_Castle_County%2C_Delaware"
+      }
+    },
+    {
+      "siteName": "Chavín de Huántar, Ancash, Peru",
+      "latitude": -9.59277,
+      "longitude": -77.17845,
+      "scope": "site",
+      "source": {
+        "matchedName": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      }
+    },
+    {
+      "siteName": "Mesa Verde, Colorado, U.S.",
+      "latitude": 37.1838,
+      "longitude": -108.4887,
+      "scope": "site",
+      "source": {
+        "matchedName": "Mesa Verde National Park",
+        "url": "https://en.wikipedia.org/wiki/Mesa_Verde_National_Park"
+      }
+    },
+    {
+      "siteName": "Yaxchilán, Chiapas, Mexico",
+      "latitude": 16.9,
+      "longitude": -90.96667,
+      "scope": "site",
+      "source": {
+        "matchedName": "Yaxchilan",
+        "url": "https://en.wikipedia.org/wiki/Yaxchilan"
+      }
+    },
+    {
+      "siteName": "Adams County, Ohio, U.S.",
+      "latitude": 39.02639,
+      "longitude": -83.43083,
+      "scope": "site",
+      "source": {
+        "matchedName": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      }
+    },
+    {
+      "siteName": "Machu Picchu, Cusco Region, Peru",
+      "latitude": -13.16333,
+      "longitude": -72.54556,
+      "scope": "site",
+      "source": {
+        "matchedName": "Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      }
+    },
+    {
+      "siteName": "Wind River Reservation, Wyoming, U.S.",
+      "latitude": 43.2808,
+      "longitude": -108.815,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Wind River Indian Reservation",
+        "url": "https://www.wikidata.org/wiki/Q1549711"
+      }
+    },
+    {
+      "siteName": "San Ildefonso Pueblo, New Mexico, U.S.",
+      "latitude": 35.89056,
+      "longitude": -106.13278,
+      "scope": "site",
+      "source": {
+        "matchedName": "San Ildefonso Pueblo, New Mexico",
+        "url": "https://en.wikipedia.org/wiki/San_Ildefonso_Pueblo%2C_New_Mexico"
+      }
+    },
+    {
+      "siteName": "Kwakwaka'wakw territories, British Columbia, Canada",
+      "latitude": 50.58389,
+      "longitude": -126.92778,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Alert Bay",
+        "url": "https://en.wikipedia.org/wiki/Alert_Bay"
+      }
+    },
+    {
+      "siteName": "Petra, Jordan",
+      "latitude": 30.3289,
+      "longitude": 35.4403,
+      "scope": "site",
+      "source": {
+        "matchedName": "Petra",
+        "url": "https://www.wikidata.org/wiki/Q5788"
+      }
+    },
+    {
+      "siteName": "Bamiyan, Afghanistan",
+      "latitude": 34.832,
+      "longitude": 67.8267,
+      "scope": "site",
+      "source": {
+        "matchedName": "Buddhas of Bamiyan",
+        "url": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan"
+      }
+    },
+    {
+      "siteName": "Jokhang Temple, Lhasa, Tibet",
+      "latitude": 29.65306,
+      "longitude": 91.0475,
+      "scope": "site",
+      "source": {
+        "matchedName": "Jokhang",
+        "url": "https://en.wikipedia.org/wiki/Jokhang"
+      }
+    },
+    {
+      "siteName": "Flanders, present-day Belgium",
+      "latitude": 51.20889,
+      "longitude": 3.22417,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Bruges",
+        "url": "https://en.wikipedia.org/wiki/Bruges"
+      }
+    },
+    {
+      "siteName": "Spain",
+      "latitude": 40.4169,
+      "longitude": -3.7033,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Madrid",
+        "url": "https://en.wikipedia.org/wiki/Madrid"
+      }
+    },
+    {
+      "siteName": "Mexica realm, Central Mexico",
+      "latitude": 19.43333,
+      "longitude": -99.13333,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Tenochtitlan",
+        "url": "https://en.wikipedia.org/wiki/Tenochtitlan"
+      }
+    },
+    {
+      "siteName": "Inka realm, Central Andes",
+      "latitude": -13.5169,
+      "longitude": -71.9786,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      }
+    },
+    {
+      "siteName": "Safavid Iran (workshop uncertain)",
+      "latitude": 32,
+      "longitude": 53,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      }
+    },
+    {
+      "siteName": "Rhineland, Germany",
+      "latitude": 50.277,
+      "longitude": 6.8607,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Rhineland",
+        "url": "https://www.wikidata.org/wiki/Q152243"
+      }
+    },
+    {
+      "siteName": "Lenape homelands, northeastern North America",
+      "latitude": 40.96769,
+      "longitude": -75.11989,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Delaware Water Gap",
+        "url": "https://en.wikipedia.org/wiki/Delaware_Water_Gap"
+      }
+    },
+    {
+      "siteName": "Early medieval Europe",
+      "latitude": 47,
+      "longitude": 2,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "France",
+        "url": "https://en.wikipedia.org/wiki/France"
+      }
+    },
+    {
+      "siteName": "England or Normandy",
+      "latitude": 49.2794,
+      "longitude": -0.7028,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Bayeux",
+        "url": "https://en.wikipedia.org/wiki/Bayeux"
+      }
+    },
+    {
+      "siteName": "Syria or Palestine",
+      "latitude": 33.51306,
+      "longitude": 36.30944,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Damascus",
+        "url": "https://en.wikipedia.org/wiki/Damascus"
+      }
+    },
+    {
+      "siteName": "Egypt or Syria (production context uncertain)",
+      "latitude": 30.04444,
+      "longitude": 31.23583,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Cairo",
+        "url": "https://en.wikipedia.org/wiki/Cairo"
+      }
+    },
+    {
+      "siteName": "North Africa or Near East (origin uncertain)",
+      "latitude": 26,
+      "longitude": 30,
+      "scope": "regional-representative",
+      "source": {
+        "matchedName": "Egypt",
+        "url": "https://en.wikipedia.org/wiki/Egypt"
+      }
+    }
+  ]
+}

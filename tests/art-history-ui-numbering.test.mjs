@@ -6,7 +6,12 @@ const HTML_PATH = new URL('../art-history-map.html', import.meta.url);
 const loadHtml = () => readFile(HTML_PATH, 'utf8');
 const cityReview = JSON.parse(await readFile(new URL('../data/art-geography-city-review.json', import.meta.url), 'utf8'));
 const cityAnchors = new Map(cityReview.cities.map(city => [city.siteName, city.anchor]));
-const reviewedPoint = (site, legacy) => cityAnchors.get(site) || legacy;
+const siteReview = JSON.parse(await readFile(new URL('../data/art-geography-site-review.json', import.meta.url), 'utf8'));
+const siteAnchors = new Map(siteReview.sites.map(({ siteName, latitude, longitude }) => [siteName, {
+  x: +((longitude + 180) * 1600 / 360).toFixed(3),
+  y: +((90 - latitude) * 800 / 180).toFixed(3),
+}]));
+const reviewedPoint = (site, legacy) => cityAnchors.get(site) || siteAnchors.get(site) || legacy;
 
 
 test('standalone document copy introduces the complete 250-work Units 1-10 map', async () => {
@@ -1759,17 +1764,17 @@ test('Unit 1 site projections use the approved exact world coordinates', async (
       'Reef Islands, Solomon Islands',
     ].map((siteName) => [siteName, SITE_WORLD_COORDINATES[siteName]])),
     {
-      'Apollo 11 Cave, Namibia': { x: 875, y: 500 },
-      'Lascaux, France': { x: 829, y: 246 },
-      'Tequixquiac, central Mexico': { x: 405, y: 380 },
-      "Tassili n'Ajjer, Algeria": { x: 850, y: 360 },
-      'Susa, Iran': { x: 1018, y: 333 },
-      'Arabian Peninsula': { x: 1010, y: 410 },
-      'Liangzhu, China': { x: 1250, y: 345 },
-      'Wiltshire, UK': { x: 812, y: 218 },
-      'Ambum Valley, Papua New Guinea': { x: 1410, y: 515 },
-      'Tlatilco, central Mexico': { x: 405, y: 382 },
-      'Reef Islands, Solomon Islands': { x: 1510, y: 560 },
+      'Apollo 11 Cave, Namibia': { x: 876.0, y: 523.333 },
+      'Lascaux, France': { x: 805.2, y: 199.762 },
+      'Tequixquiac, central Mexico': { x: 359.357, y: 311.514 },
+      "Tassili n'Ajjer, Algeria": { x: 840.0, y: 286.667 },
+      'Susa, Iran': { x: 1014.479, y: 256.931 },
+      'Arabian Peninsula': { x: 1004.444, y: 297.778 },
+      'Liangzhu, China': { x: 1333.289, y: 264.889 },
+      'Wiltshire, UK': { x: 791.884, y: 172.538 },
+      'Ambum Valley, Papua New Guinea': { x: 1438.667, y: 424.37 },
+      'Tlatilco, central Mexico': { x: 358.889, y: 313.333 },
+      'Reef Islands, Solomon Islands': { x: 1538.519, y: 445.556 },
     },
   );
 });
@@ -1848,12 +1853,12 @@ test('every Unit 5 creation site uses its reviewed Americas projection and map f
 
   const byRegion = Object.groupBy(unit5, ({ region }) => region);
   const regionRanges = {
-    mesoamerica: { left:355, right:359.433, top:313.651, bottom:410 },
-    centralAndes: { left:470, right:485, top:460.142, bottom:510 },
-    ancestralPueblo: { left:300, right:335, top:300, bottom:320 },
-    easternWoodlands: { left:420, right:430, top:270, bottom:280 },
-    northwestCoast: { left:255, right:255, top:220, bottom:220 },
-    plainsGreatBasin: { left:330, right:330, top:285, bottom:285 },
+    mesoamerica: { left:359.407, right:395.704, top:313.63, bottom:324.889 },
+    centralAndes: { left:456.985, right:480.147, top:442.635, bottom:460.142 },
+    ancestralPueblo: { left:317.828, right:328.299, top:234.739, bottom:240.486 },
+    easternWoodlands: { left:429.196, right:466.134, top:217.921, bottom:226.549 },
+    northwestCoast: { left:235.877, right:235.877, top:175.183, bottom:175.183 },
+    plainsGreatBasin: { left:316.378, right:316.378, top:207.641, bottom:207.641 },
   };
   for (const [region, works] of Object.entries(byRegion)) {
     const points = works.map(toWorldCoordinates);
@@ -1871,12 +1876,12 @@ test('every Unit 5 creation site uses its reviewed Americas projection and map f
 
   fitMapToWorks(unit5);
   const expectedScale = Math.min(3, Math.max(1, Math.min(
-    1600 / (485 - 255 + 320),
-    800 / (510 - 220 + 320),
+    1600 / (480.147 - 235.877 + 320),
+    800 / (460.142 - 175.183 + 320),
   )));
   assert.deepEqual(state.transform, {
     x:0,
-    y:400 - ((220 + 510) / 2) * expectedScale,
+    y:400 - ((175.183 + 460.142) / 2) * expectedScale,
     scale:expectedScale,
   });
   const visible = getVisibleWorldBounds(state.transform);
