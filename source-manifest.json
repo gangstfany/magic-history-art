@@ -18,7 +18,7 @@
   ],
   "excluded": "Private study media and Python cache files are excluded from the public release; draft code and prototypes are now versioned.",
   "provenanceFix": "fe9737e provenanceQualifier ?? siteQualifier already present in 4756151.",
-  "approvedSourceHtmlSha256": "389aa776edc87c9c3d6bc23ad47268fa15c639a3a1ca6f335e3cd624c47249fc",
+  "approvedSourceHtmlSha256": "c0945c9d8d5dd4a142d1b93be52f53dca2d35b0e1108ba6c71b127aa0a0b6754",
   "mediaSupplementation": {
     "workCount": 14,
     "viewCount": 18,
@@ -43,6 +43,14 @@
     "review": "data/art-geography-city-review.json",
     "cityAliases": 60,
     "artworkPayloadChanged": false
+  },
+  "siteGeographyRevision": {
+    "date": "2026-12-27",
+    "review": "data/art-geography-site-review.json",
+    "sites": 61,
+    "artworkPayloadChanged": false,
+    "overviewLayout": "Unit labels anchor to a real site; crowded labels stay near it",
+    "previousApprovedSourceHtmlSha256": "389aa776edc87c9c3d6bc23ad47268fa15c639a3a1ca6f335e3cd624c47249fc"
   },
   "comparisonWorkspaceTrial": {
     "unit": 10,
