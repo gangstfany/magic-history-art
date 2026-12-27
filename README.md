@@ -96,3 +96,9 @@ Validation: 539 supported Node checks, 10 Python tests, 250-work data validation
 Artwork → 比较 → 开始对比 opens the new course-integrated study view. Images sit beside the visible comparison question/prompt and two reading tabs: 比较分析 and 示范答案. Four existing teaching examples provide detailed A/B evidence and teacher-written, non-official model answers: AP128/129, AP107/115, AP135/139 and AP1/2. Other authored comparison pairs retain their existing comparison note and explicitly indicate when a model answer is unavailable. Return restores the original artwork; course navigation exits comparison. Artwork study tabs now scroll normally rather than sticking over images.
 
 New presentation CSS is explicitly included in the public build; no image, textbook, local-preview shell or account files are added.
+
+## Any-pair comparison preview
+
+Open an artwork and use **比较 → 自选对比作品** to select a second artwork by AP number or name. The 40 authored lessons take precedence in both artwork orders. Unreviewed pairs use the existing catalog evidence while loading. Response evidence points to specific fields on the two artworks.
+
+Build with `python3 scripts/build.py`, then start `node scripts/serve_art_comparison.mjs --preview` for the offline demonstration. Search for AP 8, open 比较, and choose AP 46 to see the sample lesson. Start the same server without `--preview` using a server-side `OPENAI_API_KEY` to enable live generation. `OPENAI_MODEL` optionally selects a Structured Outputs model. The loopback server reuses successful pair results in memory and accepts only artwork IDs. The static GitHub Pages artifact has the full selector and course evidence and preserves authored lessons. Live generation on an external site requires a separately hosted endpoint and an access policy.

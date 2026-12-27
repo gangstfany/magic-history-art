@@ -131,3 +131,27 @@ body .ac-integrated .ac-takeaway>strong{font-size:16px;font-weight:800;line-heig
 
 /* Integrate only within the existing embedded course frame. */
 body.is-embedded .ac-panel.ac-integrated{width:100%;max-width:none;margin:0;border:0;border-radius:0}
+
+.ac-target-picker {
+  margin-bottom: 16px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+.ac-target-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin-top: 8px;
+}
+.ac-target-controls input,
+.ac-target-controls select {
+  width: 100%;
+  min-width: 0;
+  background: var(--paper);
+}
+.ac-target-controls .comparison-start { justify-self: start; }
+.ac-target-controls .comparison-start:disabled { opacity: .55; cursor: default; }
+.ac-generation-status { margin: 8px 0 14px; color: var(--ink-soft); }
+.ac-common-sources { margin-top: 8px; }

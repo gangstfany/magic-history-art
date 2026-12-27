@@ -18785,6 +18785,8 @@
           panel.append(createStudyBlock('历史语境', work.context), createStudyBlock('图像内容', work.content));
         } else {
           const grid = document.createElement('div');
+          const picker = window.ArtHistoryMap?.createComparisonPicker?.(work);
+          if (picker) panel.append(picker);
           grid.className = 'comparison-grid';
           work.comparisonIds.forEach((comparisonId) => {
             const comparison = ARTWORKS.find((item) => item.id === comparisonId);
@@ -19520,7 +19522,7 @@
       assertRenderedMarkerSemantics();
     });
   </script>
-  <script type="module" src="art-comparison.mjs?v=20261106-comparison-study"></script>
+  <script type="module" src="art-comparison.mjs?v=20261204-priority-lessons"></script>
   <script type="module" src="art-category-filters.mjs?v=20261028-period-review"></script>
   <script type="module" src="art-study-panel.mjs"></script>
   <link rel="stylesheet" href="assets/art-favorites.css">
@@ -19528,6 +19530,6 @@
   <script type="module" src="module-bridge.mjs"></script>
   <link rel="stylesheet" href="assets/art-learning-flow.css?v=20261106-static-tabs">
   <script type="module" src="art-learning-flow.mjs?v=20261106-static-tabs"></script>
-  <link rel="stylesheet" href="assets/art-comparison-study.css?v=20261111-scroll">
+  <link rel="stylesheet" href="assets/art-comparison-study.css?v=20261203-all-pairs">
 </body>
 </html>

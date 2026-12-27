@@ -636,6 +636,7 @@ function createDetailHarness(
     'privateMediaOverrides',
     'PRIVATE_MEDIA_MODE',
     `"use strict";
+      const window = {};
       let imageDialogTrigger = null;
       let artworkMediaRenderGeneration = 0;
       const selectedArtworkMedia = new Map();

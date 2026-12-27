@@ -1,11 +1,11 @@
 [
   {
     "before": "",
-    "after": "  <link rel=\"stylesheet\" href=\"assets/art-comparison-study.css?v=20261106\">\n"
+    "after": "  <link rel=\"stylesheet\" href=\"assets/art-comparison-study.css?v=20261203-all-pairs\">\n"
   },
   {
     "before": "src=\"art-comparison.mjs\"",
-    "after": "src=\"art-comparison.mjs?v=20261106-comparison-study\""
+    "after": "src=\"art-comparison.mjs?v=20261204-priority-lessons\""
   },
   {
     "before": "href=\"assets/art-learning-flow.css\"",
@@ -38,5 +38,13 @@
   {
     "before": "  <script type=\"module\" src=\"module-bridge.mjs\"></script>",
     "after": "  <script type=\"module\" src=\"module-bridge.mjs\"></script>\n  <link rel=\"stylesheet\" href=\"assets/art-learning-flow.css\">\n  <script type=\"module\" src=\"art-learning-flow.mjs\"></script>"
+  },
+  {
+    "before": "",
+    "after": "          const picker = window.ArtHistoryMap?.createComparisonPicker?.(work);\n          if (picker) panel.append(picker);\n"
+  },
+  {
+    "before": "assets/map-ui.css?v=20261028-typography",
+    "after": "assets/map-ui.css?v=20261111-scroll"
   }
 ]

@@ -1,4 +1,13 @@
+import { formatGeneratedLesson } from './art-comparison-data.mjs';
+import priorityLessons from './art-comparison-lessons.mjs';
+
 const comparisonFocus = {
+ '103:104': {
+   question:'同样借用古罗马传统，David 和 Houdon 如何表现不同的公民美德？',
+   common:'两件新古典主义作品都借罗马题材或符号表现个人对共同体的责任。',
+   takeaway:'David 用宣誓场景表现为城邦承担牺牲，Houdon 用肖像表现军功与自我节制可以并存。',
+   cues:['先追踪兄弟伸出的手臂，再看三把剑与右侧家属的姿态。','先看军服与佩剑，再找手杖、手臂下的束棒和身后的犁。']
+ },
  '128:129': {question:'同样是拥抱，亲密感如何被塑造？',common:'两件作品都用相拥的身体表现亲密关系。',a:['装饰性的包裹','金箔、矩形与圆形纹样，把两具身体包成一个轮廓。'],b:['体块上的合一','方形石块、互锁手臂与共享五官，把两个人压缩成整体。'],takeaway:'共同主题不变，材料与形式改变表达。',cues:['看金色表面：图案如何包裹身体','看石块轮廓：两个人如何合成一体']},
  '107:115': {question:'同样是斜卧裸体，观看关系有何不同？',common:'两件作品都重写了西方斜卧女性裸体的传统。',a:['理想化与异域想象','光滑轮廓、拉长的脊背、后宫物件，构成被想象的场景。'],b:['现代身份与直视','平坦笔触、正面直视、女仆献花，让观看联系具体的社会关系。'],takeaway:'从身体画法，读到观者与人物的关系。',cues:['看背部：比例为何被拉长','看目光：人物如何直视观者']},
  '135:139': {question:'同样是现代住宅，建筑如何回应场地？',common:'两者都是现代周末住宅，也都使用混凝土、玻璃与行进路线。',a:['工业化的建筑原则','架空柱、白色几何体与连续坡道，把现代生活组织成清晰系统。'],b:['与场地整合','悬挑板、当地石墙与溪谷岩石，把空间伸入特定地形。'],takeaway:'比较的是设计策略，而非“技术或自然”二选一。',cues:['看架空柱：建筑如何离开地面','看悬挑与石墙：建筑如何进入溪谷']},
@@ -6,6 +15,35 @@ const comparisonFocus = {
 };
 
 const comparisonTeaching = {
+  '103:104': {
+    details: [
+      [
+        '姿态与构图',
+        '三兄弟挺直身体并伸臂，动作与视线朝父亲举起的三把剑汇聚。右侧家属的低垂姿态打破了誓师者的整齐直线。',
+        'Houdon 以真人比例雕出稳定的站姿。一手持手杖，另一侧手臂靠着束棒，佩剑已经解下，挂在束棒上。',
+        'David 让集体动作把效忠变成一个戏剧性瞬间，家属也让观者看到牺牲的代价。Houdon 则通过平静的站姿表现有军功的领袖如何节制权力。'
+      ],
+      [
+        '古典元素与物件',
+        '三道拱门把宣誓的兄弟、举剑的父亲和悲伤的家属分成三个视觉组。场景发生在古罗马传说中。',
+        '华盛顿身穿当代军服，罗马束棒上的十三根杆指向美国十三州的联合。犁和手杖提示他的平民与农场主身份。',
+        'David 把整个故事放在古代，用传说提供行为榜样。Houdon 把罗马权威的符号放在当代人物身旁，为新共和国塑造领袖形象。'
+      ],
+      [
+        '赞助与公共用途',
+        '这幅大型历史画由 Louis XVI 委托，并在法国大革命前的巴黎 Salon 展出。古罗马故事可供当时的公众讨论忠诚、义务与家庭代价。',
+        'Virginia General Assembly 委托 Houdon 制作大理石肖像。它置于 Virginia State Capitol，以公共纪念的形式塑造华盛顿的公民形象。',
+        '两件作品都把公民美德呈现给公众。法国的王室委托借历史故事表达公共义务，美国的州议会委托纪念一位真实的共和国领袖。'
+      ]
+    ],
+    prompt: 'Compare how Jacques-Louis David’s The Oath of the Horatii and Jean-Antoine Houdon’s George Washington use classical references to express civic virtue. Explain one significant similarity and one significant difference, using specific visual and contextual evidence from both works.',
+    answer: [
+      'Jacques-Louis David’s The Oath of the Horatii and Jean-Antoine Houdon’s George Washington both draw on ancient Rome to connect individual conduct with public duty. David dramatizes a collective pledge that may cost the brothers their lives, while Houdon presents military leadership as compatible with the restraint expected of a citizen.',
+      'In David’s painting, the brothers extend their arms toward the three swords held by their father. Their rigid poses converge on the weapons, while the grieving family on the right makes the cost of the pledge visible. Commissioned by Louis XVI and exhibited in Paris before the French Revolution, the painting gives a contemporary audience a Roman story through which to consider the demands of public duty.',
+      'Houdon depicts Washington in contemporary military dress beside a Roman fasces of thirteen rods, linking his authority to the union of the thirteen states. The walking cane and plow evoke civilian life and balance the sword, which he has taken off and hung from the fasces. Commissioned by Virginia’s legislature for the State Capitol, the portrait gives the early republic an image of a leader whose service includes both exercising military authority and relinquishing it.'
+    ],
+    outline: '先写共同点：两件作品都用罗马传统表达公共责任。David 段用伸臂、三剑与家属说明宣誓和牺牲，再联系王室委托。Houdon 段用束棒、佩剑与犁说明军功和节制，再联系州议会委托。每段都要说明证据怎样支持论点。'
+  },
   "128:129": {
     "details": [
       [
@@ -124,12 +162,72 @@ const comparisonTeaching = {
   }
 };
 
+export function getPriorityComparisonGroups(works) {
+  const byNumber = new Map(works.map(work => [Number(work.apNumber), work]));
+  const keys = [...Object.keys(comparisonTeaching), ...Object.keys(priorityLessons)]
+    .map(key => key.split(':').map(Number))
+    .sort(([a, b], [c, d]) => a - c || b - d);
+  const groups = new Map();
+  for (const [a, b] of keys) {
+    const first = byNumber.get(a);
+    const second = byNumber.get(b);
+    if (!first || !second) continue;
+    const unit = first.unit === second.unit ? Number(first.unit) : Infinity;
+    if (!groups.has(unit)) groups.set(unit, []);
+    groups.get(unit).push({
+      a, b, label: `AP ${a} / ${b} · ${first.titleEn} / ${second.titleEn}`
+    });
+  }
+  return [...groups.keys()].sort((a, b) => a - b).map(unit => ({
+    label: unit === Infinity ? '跨 Unit' : `Unit ${unit}`,
+    entries: groups.get(unit)
+  }));
+}
+
+function findComparisonLesson(key) {
+  const priority = priorityLessons[key];
+  if (priority) {
+    const { question, common, takeaway, cues, ...teaching } = priority;
+    return { focusInfo: { question, common, takeaway, cues }, teaching };
+  }
+  if (!comparisonTeaching[key]) return null;
+  return { focusInfo: comparisonFocus[key], teaching: comparisonTeaching[key] };
+}
+
+export function getComparisonLesson(sourceNumber, targetNumber) {
+  const direct = findComparisonLesson(sourceNumber + ':' + targetNumber);
+  if (direct) return direct;
+
+  const reverse = findComparisonLesson(targetNumber + ':' + sourceNumber);
+  if (!reverse) return {};
+
+  const { focusInfo, teaching } = reverse;
+  const [thesis, first, second] = teaching.answer;
+  return {
+    focusInfo: { ...focusInfo, cues: [...focusInfo.cues].reverse() },
+    teaching: {
+      ...teaching,
+      details: teaching.details.map(([label, a, b, explanation]) => [label, b, a, explanation]),
+      answer: [thesis, second, first]
+    }
+  };
+}
+
 /** All-unit modal comparison workspace. The original map and its state stay mounted. */
 export function getComparisonPair(works, sourceId, targetId) {
   const source = works.find(work => work.id === sourceId);
   const target = works.find(work => work.id === targetId);
-  return source && target && source !== target && source.comparisonIds.includes(targetId)
+  return source && target && source !== target
     ? [source, target] : null;
+}
+
+export function findComparisonTargets(works, sourceId, query) {
+  const text = query.trim().toLowerCase();
+  const apNumber = text.match(/^(?:ap\s*#?\s*)?(\d+)$/)?.[1];
+  const matches = work => apNumber
+    ? work.apNumber === Number(apNumber)
+    : `${work.titleEn} ${work.titleZh} ${work.artistCulture}`.toLowerCase().includes(text);
+  return works.filter(work => work.id !== sourceId && matches(work));
 }
 
 export function getComparisonNote(source, target, fallback) {
@@ -192,6 +290,7 @@ export function mountComparisonStudy(document, api) {
   filters.before(host);
   host.append(filters, workspace);
   let session = null;
+  const priorityGroups = getPriorityComparisonGroups(api.ARTWORKS);
   const element = (tag, value, className) => {
     const node = document.createElement(tag);
     if (value) node.textContent = value;
@@ -207,10 +306,50 @@ export function mountComparisonStudy(document, api) {
       host.append(english);
     }
   };
+  api.createComparisonPicker = work => {
+    const form = element('form', '', 'ac-target-picker');
+    const title = element('strong', '自选对比作品');
+    const controls = element('div', '', 'ac-target-controls');
+    const search = element('input');
+    search.type = 'search';
+    search.placeholder = '作品名或 AP 编号';
+    search.setAttribute('aria-label', '搜索对比作品');
+    const select = element('select');
+    select.setAttribute('aria-label', '选择对比作品');
+    const submit = element('button', '开始对比 ↗', 'comparison-start');
+    submit.type = 'submit';
+    function showTargets() {
+      const targets = findComparisonTargets(api.ARTWORKS, work.id, search.value);
+      const selected = select.value;
+      select.replaceChildren(element('option', targets.length ? '请选择作品' : '没有匹配的作品'));
+      select.options[0].value = '';
+      for (const target of targets) {
+        const option = element('option', `AP ${target.apNumber} · ${target.titleEn} · ${target.titleZh}`);
+        option.value = target.id;
+        select.append(option);
+      }
+      if (targets.length === 1) select.value = targets[0].id;
+      else if (targets.some(target => target.id === selected)) select.value = selected;
+      submit.disabled = !select.value;
+    }
+    search.addEventListener('input', showTargets);
+    select.addEventListener('change', () => { submit.disabled = !select.value; });
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const pair = getComparisonPair(api.ARTWORKS, work.id, select.value);
+      if (pair) open(pair, submit);
+    });
+    showTargets();
+    controls.append(search, select, submit);
+    form.append(title, controls);
+    return form;
+  };
+
   function close() {
     if (!session) return;
     const saved = session;
     session = null;
+    saved.abortGeneration?.abort();
     saved.clearViewport?.();
     workspace.style.display = saved.workspaceDisplay;
     saved.panel.remove();
@@ -240,11 +379,23 @@ export function mountComparisonStudy(document, api) {
     title.textContent='Comparison';
     const examples=element('label','','ac-examples');examples.append(element('span','比较组合'));
     const select=element('select');select.setAttribute('aria-label','比较组合');
-    for(const [a,b,label] of [[128,129,'The Kiss · Klimt / Brancusi'],[107,115,'La Grande Odalisque / Olympia'],[135,139,'Villa Savoye / Fallingwater'],[1,2,'Apollo 11 stones / Lascaux']]){
-      const option=element('option',label);option.value=a+':'+b;option.selected=pair[0].apNumber===a;select.append(option);
+    const currentPair = pair.map(work => work.apNumber).join(':');
+    for (const { label, entries } of priorityGroups) {
+      const group = element('optgroup');
+      group.label = label;
+      for (const entry of entries) {
+        const option = element('option', entry.label);
+        option.value = entry.a + ':' + entry.b;
+        option.selected = option.value === currentPair;
+        group.append(option);
+      }
+      select.append(group);
     }
-    if(![[128,129],[107,115],[135,139],[1,2]].some(([a,b])=>pair[0].apNumber===a&&pair[1].apNumber===b)){
-      const current=element('option',pair[0].titleEn+' / '+pair[1].titleEn);current.value=pair[0].apNumber+':'+pair[1].apNumber;select.prepend(current);current.selected=true;
+    if (![...select.options].some(option => option.value === currentPair)) {
+      const current = element('option', pair[0].titleEn + ' / ' + pair[1].titleEn);
+      current.value = currentPair;
+      select.prepend(current);
+      current.selected = true;
     }
     select.addEventListener('change',()=>showExample(...select.value.split(':').map(Number)));
     examples.append(select);toolbar.append(back,titleGroup,examples);
@@ -256,8 +407,9 @@ export function mountComparisonStudy(document, api) {
     const images = element('div', '', 'ac-images');
     gallery.append(images);
     const reading = element('section', '', 'ac-reading');
-    const focusInfo=comparisonFocus[pair[0].apNumber+':'+pair[1].apNumber];
-    const teaching=comparisonTeaching[pair[0].apNumber+':'+pair[1].apNumber];
+    let { focusInfo, teaching } = getComparisonLesson(pair[0].apNumber, pair[1].apNumber);
+    const generated = { status: 'idle', source: '', message: '' };
+    const cues = [];
     const tabs = element('div', '', 'ac-tabs');
     tabs.setAttribute('role', 'tablist');
     tabs.setAttribute('aria-label', '双作品比较视角');
@@ -268,14 +420,73 @@ export function mountComparisonStudy(document, api) {
     const tabDefinitions = [['focus','比较分析'],['answer','示范答案']];
     const readingPositions=new Map();let currentReadingTab=null;let openAngles=new Set([0]);
     const questionHead=element('header','','ac-reader-head');
-    questionHead.append(element('span','本组比较问题','ac-label'),element('h3',focusInfo?.question||'这两件作品有哪些值得解释的相同点与差异？','ac-fixed-question'));
-    if(teaching){
-      const english=element('div','','ac-question-english');english.append(element('span','PROMPT','ac-label'),element('p',teaching.prompt));questionHead.append(english);
+    function renderQuestion() {
+      questionHead.replaceChildren(
+        element('span', '本组比较问题', 'ac-label'),
+        element('h3', focusInfo?.question || '这两件作品有哪些值得解释的相同点与差异？', 'ac-fixed-question')
+      );
+      const english = element('div', '', 'ac-question-english');
+      english.append(element('span', 'PROMPT', 'ac-label'), element('p', teaching?.prompt ||
+        `Compare ${pair[0].titleEn} and ${pair[1].titleEn}. Explain one similarity and one difference using specific visual and contextual evidence from both works.`));
+      questionHead.append(english);
     }
+    function generationStatus() {
+      const status = element('div', '', 'ac-generation-status');
+      status.setAttribute('role', 'status');
+      status.append(element('p', generated.status === 'loading'
+        ? '正在根据两件作品的资料生成比较分析与英文范文…'
+        : generated.message));
+      if (generated.status === 'failed') {
+        const retry = element('button', '重新生成', 'comparison-start');
+        retry.type = 'button';
+        retry.addEventListener('click', generateLesson);
+        status.append(retry);
+      }
+      return status;
+    }
+    async function generateLesson() {
+      const owner = session;
+      if (!owner || teaching || generated.status === 'loading') return;
+      generated.status = 'loading';
+      owner.abortGeneration = new AbortController();
+      activate(owner.tab);
+      try {
+        const response = await window.fetch(new URL('./api/art-comparison', window.location.href), {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ sourceId: pair[0].id, targetId: pair[1].id }),
+          signal: AbortSignal.any([owner.abortGeneration.signal, AbortSignal.timeout(45_000)])
+        });
+        if (session !== owner) return;
+        if ([404, 405, 501, 503].includes(response.status)) {
+          generated.status = 'unavailable';
+          generated.message = '当前预览未连接实时生成服务。你可以先用两件作品的资料练习比较。';
+        } else {
+          if (!response.ok) throw new Error('Generation failed');
+          const { source, lesson } = await response.json();
+          if (session !== owner) return;
+          if (source !== 'ai' && source !== 'preview') throw new Error('Unknown generation source');
+          ({ focusInfo, teaching } = formatGeneratedLesson(lesson, pair));
+          generated.status = 'ready';
+          generated.source = source === 'preview' ? '预览样例 · 练习参考' : 'AI 生成 · 练习参考';
+          renderQuestion();
+          cues.forEach((cue, side) => { cue.textContent = focusInfo.cues[side]; });
+        }
+      } catch {
+        if (session !== owner) return;
+        generated.status = 'failed';
+        generated.message = '这次生成没有完成，可以重试。';
+      }
+      activate(owner.tab);
+    }
+    renderQuestion();
     function activate(id, focus = false) {
       if(currentReadingTab){
         readingPositions.set(currentReadingTab,content.scrollTop);
-        if(currentReadingTab==='focus')openAngles=new Set([...content.querySelectorAll('[data-comparison-angle]')].filter(x=>x.open).map(x=>Number(x.dataset.comparisonAngle)));
+        const angles = [...content.querySelectorAll('[data-comparison-angle]')];
+        if (currentReadingTab === 'focus' && angles.length) {
+          openAngles = new Set(angles.filter(angle => angle.open).map(angle => Number(angle.dataset.comparisonAngle)));
+        }
       }
       currentReadingTab=id;
       session.tab = id;
@@ -291,8 +502,16 @@ export function mountComparisonStudy(document, api) {
         if(focusInfo){
           const focus=element('div','','ac-focus');
 
+          if (generated.source) focus.append(element('span', generated.source, 'ac-label'));
           const common=element('div','','ac-common');common.append(element('span','共同点','ac-label'),element('p',focusInfo.common));focus.append(common);
-          focus.append(element('h4','关键差异','ac-difference-title'),element('p','3 个比较角度 · 点击展开 A/B 证据与解释','ac-analysis-help'));
+          if (focusInfo.commonSources) {
+            const sources = element('details', '', 'ac-common-sources');
+            sources.append(element('summary', '查看共同点的作品依据'));
+            focusInfo.commonSources.forEach((source, side) => sources.append(element('p', `${side ? 'B' : 'A'} · ${source}`)));
+            common.append(sources);
+          }
+          if (teaching?.limitations) focus.append(element('p', teaching.limitations, 'ac-analysis-help'));
+          focus.append(element('h4','关键差异','ac-difference-title'),element('p',`${teaching?.details.length || 0} 个比较角度 · 点击展开 A/B 证据与解释`,'ac-analysis-help'));
           if(teaching)teaching.details.forEach((detail,index)=>{
             const block=element('details','','ac-detailed-difference');block.dataset.comparisonAngle=String(index);block.open=openAngles.has(index);
             const summary=element('summary','','ac-angle-summary');summary.append(element('span',String(index+1).padStart(2,'0'),'ac-angle-number'),element('strong',detail[0]));block.append(summary);
@@ -308,15 +527,31 @@ export function mountComparisonStudy(document, api) {
           }
           const takeaway=element('div','','ac-takeaway');takeaway.append(element('span','这组比较的重点','ac-label'),element('strong',focusInfo.takeaway));focus.append(takeaway);
 
+          if (teaching?.sources?.length) {
+            const sources = element('details', '', 'ac-answer-outline');
+            sources.append(element('summary', '参考资料'));
+            const list = element('ul');
+            for (const source of teaching.sources) {
+              const link = element('a', new URL(source).hostname.replace(/^www\./, ''));
+              link.href = source;
+              link.target = '_blank';
+              link.rel = 'noopener noreferrer';
+              const row = element('li');
+              row.append(link);
+              list.append(row);
+            }
+            sources.append(list);
+            focus.append(sources);
+          }
           content.append(focus);
         }else{
           const note = element('div', '', 'ac-note');
-          note.append(element('h3','比较分析'));
+          note.append(element('h3','作品资料对照'), generationStatus());
           bilingual(note, getComparisonNote(...pair, api.createComparisonAngle));content.append(note);
         }
       } else if(id==='answer'){
         const answer=element('article','','ac-model-answer');
-        answer.append(element('span','教学示范 · 非官方答案','ac-label'),element('h3','Model Answer'),element('p','先看比较论点，再看两件作品的证据怎样支持解释。','ac-model-guide'));
+        answer.append(element('span',generated.source || (teaching ? '教学示范 · 非官方答案' : '比较练习'),'ac-label'),element('h3','Model Answer'),element('p','先看比较论点，再看两件作品的证据怎样支持解释。','ac-model-guide'));
         if(teaching){
 
           const count=teaching.answer.join(' ').trim().split(/\s+/).length;
@@ -327,7 +562,7 @@ export function mountComparisonStudy(document, api) {
             passage.append(element('h4',labels[index]||'回扣比较','ac-answer-role'),element('p',paragraph,'ac-model-paragraph'));answer.append(passage);
           });
           const outline=element('details','','ac-answer-outline');outline.append(element('summary','查看中文答题结构'),element('p',teaching.outline));answer.append(outline);
-        }else{answer.append(element('p','这组暂未编写示范答案，请先从比较重点中选取证据。'));}
+        }else{answer.append(generationStatus());}
         content.append(answer);
       } else {
         const columns = element('div', '', 'ac-columns');
@@ -412,12 +647,15 @@ export function mountComparisonStudy(document, api) {
       });
       else switcher.append(element('span', '完整作品视图', 'ac-meta'));
       card.append(stage);
-      if(focusInfo)card.append(element('p',focusInfo.cues[side],'ac-look-cue'));
+      const cue = element('p', focusInfo?.cues[side] || work.recognitionAnchors[0], 'ac-look-cue');
+      cues.push(cue);
+      card.append(cue);
       card.append(switcher, credits);
       images.append(card);
       show(0);
     });
     activate('focus');
+    if (!teaching) void generateLesson();
     panel.tabIndex=-1;
     panel.setAttribute('role','region');
 
